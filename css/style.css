@@ -1,0 +1,22 @@
+@import url("https://fonts.google.com/specimen/Roboto/glyphs");
+
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+body {
+	background-color: lightgoldenrodyellow;
+	font-family: 'Roboto'; serif;
+	font-size: 18px;
+	margin: 0px;
+}
+h2 {
+	font-family: 'Roboto', sans-serif;
+	font-weight: bold;
+	margin-inline-start: 12px;
+	margin-inline-end: -12px;	
+}
+a {
+	text-decoration: none;
+}
